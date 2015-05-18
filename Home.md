@@ -3,4 +3,5 @@ Are you looking for an on-screen keyboard that will work with your phone's small
 DotDash Keyboard is a drop-in replacement for Android's on-screen keyboard. It allows you to enter text via untimed Morse code, using three main buttons: Dot, Dash, and Space (as well as Shift and Delete).
 
 * [[How to use it]]
+* [[Supported code groups]]
 * [[FAQ]]
