@@ -35,8 +35,9 @@ Y | - . - - | Z | - - . .
 
 ### Punctuation
 
-| *Symbol* | *Name* | *Code Group* |
-|  | Enter/New line | . - . - |
+| Symbol | Name | Code Group |
+|:---:|:---|:---|
+|  | Enter/New line | . - . - or . - . - . .|
 | ' | Apostrophe | . - - - - . |
 | @ | At sign | . - - . - . |
 | & | Ampersand | . - . . . |
