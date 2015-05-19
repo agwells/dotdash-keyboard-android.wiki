@@ -48,8 +48,10 @@ These approaches weren't really usable in DotDash Keyboard, because they require
 
 ### How about diacriticals? Unicode?
 
-I've got these on my to-do list. :) Wikipedia includes a list of Morse encodings for (many diacritical letters)[http://en.wikipedia.org/wiki/Morse_code#Letters.2C_numbers.2C_punctuation.2C_prosigns_and_non-English_variants]. Some of these overlap with some of my custom abbreviation code groups, so I may rework a few of them yet.
+I've got these on my to-do list. :) Wikipedia includes a list of Morse encodings for [many diacritical letters](http://en.wikipedia.org/wiki/Morse_code#Letters.2C_numbers.2C_punctuation.2C_prosigns_and_non-English_variants). Some of these overlap with some of my custom abbreviation code groups, so I may rework a few of them yet.
 
 More importantly to DotDash keyboard, the Wikipedia list of diacritical letters overloads many of them. For instance, it's the same code for O with an umlaut, O with an accute accent, and O with a stroke through it. In practice, I imagine the listener determines which is which based on which language they're speaking. And indeed, I could put a language selection option into DotDash Keyboard to handle that. But I often write words in English, Spanish, and Maori, so I'm as likely to want an accute accent, a diaresis, or a macron. So I'm more inclined to again invent my own system, wherein some particular code group will represent a particular diacritical mark, and then the following code group indicates which letter to place it over (or a null code group to represent the diacritical on its own). This would be more like the behavior of many computer keyboard systems.
+
+(If DotDash keyboard was my full-time job, I might add support for both modes. But I don't make any money off this. It's just a hobby, and a piece of software I use.)
 
 I am inclined to do something similar to add Unicode support. A code group that represents "start unicode", followed by the number for a unicode glyph, followed by an "end unicode" code group.
