@@ -16,3 +16,10 @@ A: This was actually a design decision. Not only does my phone have a tiny scree
 ### Q: Where did you get all those Morse code groups for punctuation marks?
 
 A: I made 'em up! See the Github page for this project, for more details.
+
+
+### Q: Can I add my own code groups?
+
+Not in the app itself. In a perfect world, I'd put a full editor into DotDash that lets you customize all the code groups, but writing that would be a bigger task than writing the entirety of the whole program.
+
+So for now, DotDash just has a hard-coded list of codes. If you can compile an Android app, it's trivially easy to edit that and recompile your own custom version (and hey, DotDash is open source, so go for it). But if you can't, it's not.
