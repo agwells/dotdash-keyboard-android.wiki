@@ -37,7 +37,6 @@ Y | - . - - | Z | - - . .
 
 | Symbol | Name | Code Group |
 |:---:|:---|:---|
-|  | Enter/New line | . - . - or . - . - . .|
 | ' | Apostrophe | . - - - - . |
 | @ | At sign | . - - . - . |
 | & | Ampersand | . - . . . |
@@ -55,4 +54,29 @@ Y | - . - - | Z | - - . .
 | " | Quotation mark | . - . . - . |
 | ; | Semicolon | - . - . - . |
 | / | Slash | - . . - . |
-| `_` | Underscore | . . - - . - |
+| \_ | Underscore | . . - - . - |
+
+### Custom additions
+
+I use Dot Dash Keyboard as my **only** keyboard on my Android phone, and have been since January 2012. One of the first things I noticed was how incomplete Morse code is. So I've invented code groups to support all of the punctuation marks on a standard QWERTY keyboard.
+
+| Symbol | Name | Code Group | Prosign | Mnemonic|
+|:---:|:---|:---|:---:|:---|
+| \n | Enter | . - . - | AA | AA prosign customarily represents "end of line"
+| \n | Enter | . - . - . . | AL | A user requested support for the AL prosign for enter as well.
+| # | Hash | . . . . - - | HM | **H**ash **M**ark
+| ^ | Caret | . - - . . - . | PO | **P**ower **O**f
+| ~ | Tilde | . . . - - . - | SQ | **SQ**uiggle
+| % | Percent | . - - . . - . | PR | **P**e**R**cent
+| \| | Pipe | . - - . . . | PI | **PI**pe
+| \ | Backslash | . - . . - | EX | Reverse of forward-slash (XE - . . - .)
+| * | Asterisk | - . - . - | KA | Similar to + (. - . - .)
+
+The code groups for matching bracket characters, follow the pattern set by the official code group for parentheses; the code group for the opening symbol is the same as the code group for the closing symbol, but short one signal.
+
+| Symbol | Name | Opening | Closing | Prosign | Mnemonic
+|:---:|:---|:---|:---|:---:|:---
+| \( \) | Parentheses | - . - - . | - . - - . - | KK | Defined by ITU
+| \[ \] | Square brackets | . . - . . | . . - . . - | UU | Shaped a bit like a U
+| { } | Curly brackets | . - - . - | . - - . - - | WW | Shaped a bit like a W
+| \< \> | Pointy brackets | - - . - - | - - . - - . | GG | **G**reater than
