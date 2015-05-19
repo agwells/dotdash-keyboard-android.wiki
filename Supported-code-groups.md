@@ -14,6 +14,7 @@ The most important minor variation is the use of the *AA* prosign (.-.-) as an "
 ### Letters
 
 | A | . - | N | - . |
+|-|-|-|
 | B | - . . . | O | - - - |
 | C | - . - . | P | . - - . |
 | D | - . . | Q | - - . - |
