@@ -54,7 +54,7 @@ Y | - . - - | Z | - - . .
 | / | Slash | - . . - . |
 | \_ | Underscore | . . - - . - |
 
-### Aaron Wells' additions to Morse code
+### [[Wells extended Morse code]]
 
 I use Dot Dash Keyboard as my **only** keyboard on my Android phone, and have been since January 2012. One of the first things I noticed was how incomplete Morse code is. So I've invented code groups to support all of the punctuation marks on a standard QWERTY keyboard.
 
