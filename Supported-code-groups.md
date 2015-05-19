@@ -6,7 +6,7 @@ If you're actually using DotDash keyboard right now, just swipe up off of the ke
 
 DotDash Keyboard uses International Morse code, cribbed mainly from [Wikipedia](http://en.wikipedia.org/wiki/Morse_code#Letters.2C_numbers.2C_punctuation). This is actually English language International Morse Code as [defined by the International Telecommunications Union](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en), plus a few punctuation marks that are not official but are widely recognized.
 
-The most important minor variation is the use of the *AA* prosign (.-.-) as an "Enter" key. This acts exactly the same as pressing the "Enter" or "Go" button in a normal Android soft keyboard. Depending on application context, it will either insert a newline, or submit what you've currently typed. (You can change this to *AL* (.-.-..) from the settings menu.)
+The most important minor variation is the use of the *AA* digraph (.-.-) as an "Enter" key. This acts exactly the same as pressing the "Enter" or "Go" button in a normal Android soft keyboard. Depending on application context, it will either insert a newline, or submit what you've currently typed. (You can change this to *AL* (.-.-..) from the settings menu.)
 
 
 ### Letters
@@ -58,10 +58,10 @@ Y | - . - - | Z | - - . .
 
 I use Dot Dash Keyboard as my **only** keyboard on my Android phone, and have been since January 2012. One of the first things I noticed was how incomplete Morse code is. So I've invented code groups to support all of the punctuation marks on a standard QWERTY keyboard.
 
-| Symbol | Name | Code Group | Prosign | Mnemonic|
+| Symbol | Name | Code Group | Digraph | Mnemonic|
 |:---:|:---|:---|:---:|:---|
 | \n | Enter | . - . - | AA | AA prosign customarily represents "end of line"
-| \n | Enter | . - . - . . | AL | A user requested support for the AL prosign for enter as well.
+| \n | Enter | . - . - . . | AL | A user requested support for the AL digraph for enter as well.
 | # | Hash | . . . . - - | HM | **H**ash **M**ark
 | ^ | Caret | . - - . . - . | PO | **P**ower **O**f
 | ~ | Tilde | . . . - - . - | SQ | **SQ**uiggle
@@ -72,7 +72,7 @@ I use Dot Dash Keyboard as my **only** keyboard on my Android phone, and have be
 
 The code groups for matching bracket characters, follow the pattern set by the official code group for parentheses; the code group for the opening symbol is the same as the code group for the closing symbol, but short one signal.
 
-| Symbol | Name | Opening | Closing | Prosign | Mnemonic
+| Symbol | Name | Opening | Closing | Digraph | Mnemonic
 |:---:|:---|:---|:---|:---:|:---
 | \( \) | Parentheses | - . - - . | - . - - . - | KK | Defined by ITU
 | \[ \] | Square brackets | . . - . . | . . - . . - | UU | Shaped a bit like a U
