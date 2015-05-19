@@ -2,7 +2,7 @@ In order to make it easier to use Morse code as the only input method on my phon
 
 I'm releasing these code groups under the public domain. If you'd like to adopt them in your own Morse code software, feel free to do so. (Though I would appreciate a shout-out.)
 
-| Symbol | Name | Code Group | Prosign | Mnemonic|
+| Symbol | Name | Code Group | Digraph | Mnemonic|
 |:---:|:---|:---|:---:|:---|
 | \n | Enter | . - . - | AA | AA prosign customarily represents "end of line"
 | # | Hash | . . . . - - | HM | **H**ash **M**ark
@@ -15,7 +15,7 @@ I'm releasing these code groups under the public domain. If you'd like to adopt 
 
 The code groups for matching bracket characters, follow the pattern set by the official code group for parentheses; the code group for the opening symbol is the same as the code group for the closing symbol, but short one signal.
 
-| Symbol | Name | Opening | Closing | Prosign | Mnemonic
+| Symbol | Name | Opening | Closing | Digraph | Mnemonic
 |:---:|:---|:---|:---|:---:|:---
 | \( \) | Parentheses | - . - - . | - . - - . - | KK | Standard; defined by the ITU
 | \[ \] | Square brackets | . . - . . | . . - . . - | UU | Shaped a bit like a U
@@ -28,7 +28,7 @@ I use DotDash Keyboard as my **only** keyboard on my Android phone, and have bee
 
 After a few months of that I thought, why not just come up with my own code group for #? I'd already basically done that for newline, using the traditional "end of line" AA prosign to represent the newline.
 
-So, I added the HM prosign for the # character to DotDash Keyboard 1.1.6, using the mnemonic Hash Mark. I based this on the pattern set by the ITU's adoption of the AC prosign for the @ character in 2004, which was adopted with the idea that it was a mnemonic for "Commercial At" or the shape of the character.
+So, I added the HM digraph for the # character to DotDash Keyboard 1.1.6, using the mnemonic Hash Mark. I based this on the pattern set by the ITU's adoption of the AC digraph for the @ character in 2004, which was adopted with the idea that it was a mnemonic for "Commercial At" or the shape of the character.
 
 Having done this, my life was much easier, but now I was still swiping a lot to make emoticons, especially the kissy face **\:\-\*** and the heart **\<3** when exchanging cutesy text messages with my SO. Sometimes if I felt too lazy I'd just type the words "kiss" or "heart" instead. And then it hit me, why not add code groups for those too? Heck, why not add enough to replace the utility keyboard entirely? So I did, and released this in DotDash Keyboard version 1.1.7.
 
