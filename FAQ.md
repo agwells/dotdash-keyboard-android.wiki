@@ -15,7 +15,7 @@ A: This was actually a design decision. Not only does my phone have a tiny scree
 
 ### Q: Where did you get all those Morse code groups for punctuation marks?
 
-A: I made 'em up! See the Github page for this project, for more details.
+A: I made 'em up! I humbly call it [[Wells extended Morse code]]. Feel free to use those symbols in your own Morse code applications, although I would appreciate a shout-out.
 
 
 ### Q: Can I add my own code groups?
