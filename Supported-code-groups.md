@@ -6,8 +6,6 @@ If you're actually using DotDash keyboard right now, just swipe up off of the ke
 
 DotDash Keyboard uses International Morse code, cribbed mainly from [Wikipedia](http://en.wikipedia.org/wiki/Morse_code#Letters.2C_numbers.2C_punctuation). This is actually English language International Morse Code as [defined by the International Telecommunications Union](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en), plus a few punctuation marks that are not official but are widely recognized.
 
-Because official and even unofficial conventional Morse code is rather incomplete compared to a computer keyboard, I've also invented a number code groups to try to reach feature parity with a standard computer keyboard. As a result, DotDash is the first Morse code keyboard I'm aware of, that allows you to program in Morse code.
-
 The most important minor variation is the use of the *AA* prosign (.-.-) as an "Enter" key. This acts exactly the same as pressing the "Enter" or "Go" button in a normal Android soft keyboard. Depending on application context, it will either insert a newline, or submit what you've currently typed. (You can change this to *AL* (.-.-..) from the settings menu.)
 
 
@@ -56,7 +54,7 @@ Y | - . - - | Z | - - . .
 | / | Slash | - . . - . |
 | \_ | Underscore | . . - - . - |
 
-### Custom additions
+### Aaron Wells' additions to Morse code
 
 I use Dot Dash Keyboard as my **only** keyboard on my Android phone, and have been since January 2012. One of the first things I noticed was how incomplete Morse code is. So I've invented code groups to support all of the punctuation marks on a standard QWERTY keyboard.
 
