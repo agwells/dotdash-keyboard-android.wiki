@@ -4,14 +4,15 @@ I'm releasing these code groups under the public domain. If you'd like to adopt 
 
 | Symbol | Name | Code Group | Digraph | Mnemonic|
 |:---:|:---|:---|:---:|:---|
-| \n | Enter | . - . - | AA | AA prosign customarily represents "end of line"
-| # | Hash | . . . . - - | HM | **H**ash **M**ark
-| ^ | Caret | . - - . . - . | PO | **P**ower **O**f
-| ~ | Tilde | . . . - - . - | SQ | **SQ**uiggle
-| % | Percent | . - - . . - . | PR | **P**e**R**cent
-| \| | Pipe | . - - . . . | PI | **PI**pe
-| \ | Backslash | . - . . - | EX | Reverse of forward-slash (XE - . . - .)
-| * | Asterisk | - . - . - | KA | Similar to + (. - . - .)
+| `\n` | Enter | . - . - | AA | AA prosign customarily represents "end of line"
+| `#` | Hash | . . . . - - | HM | **H**ash **M**ark
+| `^` | Caret | . - - . . - . | PO | **P**ower **O**f
+| `~` | Tilde | . . . - - . - | SQ | **SQ**uiggle
+| `%` | Percent | . - - . . - . | PR | **P**e**R**cent
+| `\|` | Pipe | . - - . . . | PI | **PI**pe
+| `\` | Backslash | . - . . - | EX | Reverse of forward-slash (XE - . . - .)
+| `*` | Asterisk | - . - . - | KA | Similar to + (. - . - .)
+| `` ` `` | Backtick | - - . . - | GA | **G**rave **A**ccent (not yet supported in DotDash Keyboard)
 
 The code groups for matching bracket characters, follow the pattern set by the official code group for parentheses; the code group for the opening symbol is the same as the code group for the closing symbol, but short one signal.
 
@@ -32,7 +33,7 @@ So, I added the HM digraph for the # character to DotDash Keyboard 1.1.6, using 
 
 Having done this, my life was much easier, but now I was still swiping a lot to make emoticons, especially the kissy face **\:\-\*** and the heart **\<3** when exchanging cutesy text messages with my SO. Sometimes if I felt too lazy I'd just type the words "kiss" or "heart" instead. And then it hit me, why not add code groups for those too? Heck, why not add enough to replace the utility keyboard entirely? So I did, and released this in DotDash Keyboard version 1.1.7.
 
-In retrospect, I forgot the grave accent (\`). I'll have to add that in 1.1.8.
+In retrospect, I forgot the backtick aka grave accent (\`). I've provisionally assigned a code group to it, and will try to add it in the next release of DotDash.
 
 ### The rationale
 
