@@ -56,3 +56,14 @@ More importantly to DotDash keyboard, the Wikipedia list of diacritical letters 
 (If DotDash keyboard was my full-time job, I might add support for both modes. But I don't make any money off this. It's just a hobby, and a piece of software I use.)
 
 I am inclined to do something similar to add Unicode support. A code group that represents "start unicode", followed by the number for a unicode glyph, followed by an "end unicode" code group.
+
+### Alternatives
+
+I'm not the only person to have this idea. [This stack exchange page](https://ham.stackexchange.com/questions/10260/morse-code-meta-command-sequences) links to a few other Morse code extensions:
+
+* A Morse code optimized for use with a sip-and-puff accessibility input device (and many Morse accessibility links)
+    * https://www.makoa.org/jlubin/morsecode.htm
+* TandemMaster USB Morse code device's default code set:
+    * http://www.tandemmaster.org/morse_code.html
+* The code sets supported by Gboard's Morse code setting:
+    * https://gist.github.com/natevw/0fce6b56c606632f8ee780b5d493f94e
